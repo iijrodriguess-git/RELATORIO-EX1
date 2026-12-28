@@ -45,3 +45,9 @@ Tudo funciona de forma interativa e responsiva, sem necessidade de backend.
 | Detalhes expansíveis       | Clique na linha para ver mais informações              |
 | Alternância de métrica     | Barra de progresso pode mostrar Matrículas ou Aulas    |
 | Totalmente responsivo      | Funciona bem em celular e desktop                      |
+
+## Autor
+Desenvolvido por [José Rodrigues]
+Designer Gráfico & Engenheiro de SoftwareProjetos que unem design visual e funcionalidade.
+LinkedIn [www.linkedin.com/in/ijrodrigues]
+GitHub [blocked]
