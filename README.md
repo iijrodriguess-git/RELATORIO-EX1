@@ -50,4 +50,4 @@ Tudo funciona de forma interativa e responsiva, sem necessidade de backend.
 Desenvolvido por [José Rodrigues]
 Designer Gráfico & Engenheiro de SoftwareProjetos que unem design visual e funcionalidade.
 LinkedIn [www.linkedin.com/in/ijrodrigues]
-GitHub [blocked]
+GitHub [https://github.com/iijrodriguess-git/JRodrigues]
