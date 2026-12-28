@@ -5,7 +5,7 @@ Dashboard interativo de relatório mensal desenvolvido para o **Instituto Pedro 
 Mostra de forma clara e visual os principais indicadores do mês: alunos novos, matrículas e aulas por modalidade.
 
 **Demonstração ao vivo:**  
-[https://seu-usuario.github.io/relatorio-iph](https://seu-usuario.github.io/relatorio-iph)
+[https://iijrodriguess-git.github.io/RELATORIO-EX1/](https://iijrodriguess-git.github.io/RELATORIO-EX1/)
 
 ---
 
